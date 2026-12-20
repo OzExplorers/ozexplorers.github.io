@@ -3,7 +3,7 @@ layout: post
 title: 移民局系统出错，签证申请批了两次，能退款吗？
 subtitle: A System Glitch Got My Visa Granted Twice, Can I Get a Refund?
 author: Oz Explorer
-date: 2026-12-21
+date: 2026-12-21 7:00:00 +0800
 categories: 澳洲生活
 tags:
   - 澳大利亚
