@@ -9,6 +9,7 @@ tags:
   - 澳大利亚
   - 签证
 excerpt_separator: <!--more-->
+excerpt_image: assets/images/2024/202411031.png
 ---
 众所周知，155 签证（Resident Return Visa）在 2026 年 7 月的时候，从 490 刀[暴涨到 1475 刀](https://www.ozexplorers.com/澳洲生活/2026/07/01/australia-visa-fees-increase-2026.html)。
 
